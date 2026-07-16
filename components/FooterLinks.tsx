@@ -1,8 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
-import QrCode from "@/public/assets/images/qr-code.png"
-import Certification from "@/public/assets/images/certification.png"
-import GrayLogoIcon from "@/components/icons/GrayLogoIcon"
+import QrCode from "@/public/assets/images/qr-code.png";
+import Certification from "@/public/assets/images/certification.png";
+import GrayLogoIcon from "@/components/icons/GrayLogoIcon";
 
 const footerLinks = [
   {
@@ -78,10 +78,6 @@ const footerLinks = [
   },
 ];
 
-const leftSections = footerLinks.slice(0, 3);
-const middleSections = footerLinks.slice(3, 6);
-const connectSection = footerLinks[6];
-
 export default function FooterLinks() {
   const leftSections = footerLinks.slice(0, 3);
   const middleSections = footerLinks.slice(3, 6);
@@ -90,93 +86,89 @@ export default function FooterLinks() {
   return (
     <section className="bg-[#F3F3F3]">
       <div className="mx-auto max-w-[1280px] px-8">
-        <div className="grid border-b border-[#D9D9D9] py-12 lg:grid-cols-[220px_220px_220px] lg:justify-center lg:gap-x-28">
-          <div className="space-y-8">
-            {leftSections.map((section) => (
-              <div key={section.title}>
-                <h3 className="mb-2 text-[12px] font-semibold text-[#143E73]">
-                  {section.title}
-                </h3>
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 border-b border-[#D9D9D9] py-12 lg:grid-cols-[220px_220px_220px] lg:justify-center lg:gap-x-16 lg:gap-y-0">          <div className="space-y-8">
+          {leftSections.map((section) => (
+            <div key={section.title}>
+              <h3 className="mb-2 text-[12px] font-semibold text-[#143E73]">
+                {section.title}
+              </h3>
 
-                <ul className="space-y-[2px]">
-                  {section.links.map((link) => (
-                    <li key={link.label}>
-                      <Link
-                        href={link.href}
-                        className="text-[11px] leading-[15px] text-[#143E73]"
-                      >
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
+              <ul className="space-y-[2px]">
+                {section.links.map((link) => (
+                  <li key={link.label}>
+                    <Link
+                      href={link.href}
+                      className="text-[11px] leading-[15px] text-[#143E73]"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
 
-          <div className="mt-8 space-y-8 lg:mt-0">
-            {middleSections.map((section) => (
-              <div key={section.title}>
-                <h3 className="mb-2 text-[12px] font-semibold text-[#143E73]">
-                  {section.title}
-                </h3>
+          <div className="space-y-8 lg:contents">
+            <div className="space-y-8">
+              {middleSections.map((section) => (
+                <div key={section.title}>
+                  <h3 className="mb-2 text-[12px] font-semibold text-[#143E73]">
+                    {section.title}
+                  </h3>
 
-                <ul className="space-y-[2px]">
-                  {section.links.map((link) => (
-                    <li key={link.label}>
-                      <Link
-                        href={link.href}
-                        className="text-[11px] leading-[15px] text-[#143E73]"
-                      >
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-8 lg:mt-0">
-            <h3 className="mb-2 text-[12px] font-semibold text-[#143E73]">
-              {connectSection.title}
-            </h3>
-
-            <ul className="space-y-[2px]">
-              {connectSection.links.map((link) => (
-                <li key={link.label}>
-                  <Link
-                    href={link.href}
-                    className="text-[11px] leading-[15px] text-[#143E73]"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
+                  <ul className="space-y-[2px]">
+                    {section.links.map((link) => (
+                      <li key={link.label}>
+                        <Link
+                          href={link.href}
+                          className="text-[11px] leading-[15px] text-[#143E73]"
+                        >
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ul>
-
-            <div className="mt-6">
-              <Image
-                src={QrCode}
-                alt="QR Code"
-                width={70}
-                height={70}
-              />
             </div>
 
-            <div className="mt-5">
-              <Image
-                src={Certification}
-                alt="Certification"
-                width={200}
-                height={55}
-              />
+            <div>
+              <h3 className="mb-2 text-[12px] font-semibold text-[#143E73]">
+                {connectSection.title}
+              </h3>
+
+              <ul className="space-y-[2px]">
+                {connectSection.links.map((link) => (
+                  <li key={link.label}>
+                    <Link
+                      href={link.href}
+                      className="text-[11px] leading-[15px] text-[#143E73]"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-6">
+                <Image src={QrCode} alt="QR Code" width={70} height={70} />
+              </div>
+
+              <div className="mt-5">
+                <Image
+                  src={Certification}
+                  alt="Certification"
+                  width={200}
+                  height={55}
+                />
+              </div>
             </div>
           </div>
         </div>
 
         <div className="flex flex-col items-center justify-between gap-6 py-6 lg:flex-row">
-         <GrayLogoIcon />
+          <GrayLogoIcon />
 
           <p className="text-center text-[10px] text-[#777777]">
             Copyright © 2026 Jordan Kuwait Bank - All Rights Reserved.

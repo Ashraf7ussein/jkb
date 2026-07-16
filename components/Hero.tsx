@@ -22,7 +22,7 @@ export default function Hero() {
             account that recognizes
           </h1>
 
-          <p className="mx-auto mt-6 max-w-[620px] text-sm leading-7 text-white/80 md:text-base">
+          <p className="mx-auto mt-6 max-w-[620px] text-sm leading-7 text-white md:text-base">
             If you have an eligible account checking account and a qualifying
             savings account.
           </p>

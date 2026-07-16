@@ -1,88 +1,79 @@
 import Facebook from "@/components/icons/Facebook";
-import Helpcentericon from "@/components/icons/Helpcentericon";
 import Instagram from "@/components/icons/Instagram";
 import Linkedin from "@/components/icons/Linkedin";
 import LocationIcon from "@/components/icons/LocationIcon";
 import WhatsApp from "@/components/icons/WhatsApp";
-import X from "@/components/icons/X";
 import Youtube from "@/components/icons/Youtube";
+import X from "@/components/icons/X";
+import ContactIcon from "./icons/Contacticon";
 
 export default function FooterTop() {
   return (
-    <section className="bg-[#F8C63D]">
-      <div className="mx-auto max-w-[1120px] px-5">
-        <div className="grid lg:grid-cols-4">
-          {/* Need Help */}
-          <div className="flex items-center border-b border-[#D7AA18] py-10 lg:border-b-0 lg:border-r lg:pr-10">
-            <h3 className="text-[22px] font-medium text-[#143E73]">
-              Need Help?
-            </h3>
-          </div>
+   <section className="bg-[#F2C62C]">
+  <div className="mx-auto max-w-[1440px] px-6 lg:px-[60px]">
+    <div className="flex flex-col lg:flex-row lg:items-center">
+      <div className="py-10 lg:pr-10">
+        <h2 className="text-[24px] font-light text-[#0373BB]">
+          Need Help?
+        </h2>
+      </div>
 
-          {/* Call Us */}
-          <div className="flex justify-between border-b border-[#D7AA18] py-10 lg:border-b-0 lg:border-r lg:px-10">
-            <div>
-              <p className="text-[15px] text-[#143E73]">
-                Call Us
-              </p>
+      {/* Divider */}
+      <div className="hidden lg:block h-12 w-px bg-white/70" />
 
-              <h3 className="mt-2 text-[36px] font-bold leading-none text-[#143E73]">
-                080022066
-              </h3>
-            </div>
+      {/* Call Us */}
+      <div className="flex items-center justify-between py-10 lg:px-10">
+        <div>
+          <p className="text-[16px] font-semibold text-[#0373BB]">
+            Call Us
+          </p>
 
-            <Helpcentericon className="h-7 w-7 shrink-0 text-[#143E73]" />
-          </div>
+          <h3 className="mt-2 text-[36px] font-bold leading-none text-[#1F3A6D]">
+            080022066
+          </h3>
+        </div>
 
-          {/* Branch */}
-          <div className="flex justify-between border-b border-[#D7AA18] py-10 lg:border-b-0 lg:border-r lg:px-10">
-            <div>
-              <p className="text-[15px] text-[#143E73]">
-                Find A Jordan Kuwait Bank
-              </p>
+        <ContactIcon className="ml-8 h-7 w-7 text-[#143E73]" />
+      </div>
 
-              <h3 className="mt-2 text-[36px] font-bold leading-none text-[#143E73]">
-                Branch
-              </h3>
-            </div>
+      {/* Divider */}
+      <div className="hidden lg:block h-12 w-px bg-white/70" />
 
-            <LocationIcon className="h-7 w-7 shrink-0 text-[#143E73]" />
-          </div>
+      {/* Branch */}
+      <div className="flex items-center justify-between py-10 lg:px-10">
+        <div>
+          <p className="text-[16px] font-semibold text-[#0373BB]">
+            Find A Jordan Kuwait Bank
+          </p>
 
-          {/* Social */}
-          <div className="py-10 lg:pl-10">
-            <p className="text-[15px] text-[#143E73]">
-              Stay Connected
-            </p>
+          <h3 className="mt-2 text-[36px] font-bold leading-none text-[#1F3A6D]">
+            Branch
+          </h3>
+        </div>
 
-            <div className="mt-6 flex items-center gap-5">
-              <a href="#">
-                <Facebook className="h-6 w-6 text-[#143E73] hover:opacity-70" />
-              </a>
+        <LocationIcon className="ml-8 h-7 w-7 text-[#143E73]" />
+      </div>
 
-              <a href="#">
-                <Instagram className="h-6 w-6 text-[#143E73] hover:opacity-70" />
-              </a>
+      {/* Divider */}
+      <div className="hidden lg:block h-12 w-px bg-white/70" />
 
-              <a href="#">
-                <X className="h-6 w-6 text-[#143E73] hover:opacity-70" />
-              </a>
+      {/* Social */}
+      <div className="py-10 lg:pl-10">
+        <p className="text-[16px] font-semibold text-[#0373BB]">
+          Stay Connected
+        </p>
 
-              <a href="#">
-                <Youtube className="h-6 w-6 text-[#143E73] hover:opacity-70" />
-              </a>
-
-              <a href="#">
-                <Linkedin className="h-6 w-6 text-[#143E73] hover:opacity-70" />
-              </a>
-
-              <a href="#">
-                <WhatsApp className="h-6 w-6 text-[#143E73] hover:opacity-70" />
-              </a>
-            </div>
-          </div>
+        <div className="mt-6 flex items-center gap-3">
+          <Facebook className="h-6 w-6 text-[#143E73]" />
+          <Instagram className="h-6 w-6 text-[#143E73]" />
+          <X className="h-6 w-6 text-[#143E73]" />
+          <WhatsApp className="h-6 w-6 text-[#143E73]" />
+          <Linkedin className="h-6 w-6 text-[#143E73]" />
+          <Youtube className="h-6 w-6 text-[#143E73]" />
         </div>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
   );
 }

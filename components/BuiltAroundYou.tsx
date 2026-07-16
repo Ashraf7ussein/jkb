@@ -37,8 +37,8 @@ const FEATURES = [
 
 export default function BuiltAroundYou() {
     return (
-        <section className="bg-white py-20 lg:py-28">
-            <div className="mx-auto max-w-[1120px] px-5">
+        <section className="bg-white py-[30px] lg:py-28">
+            <div className="mx-auto max-w-[1120px] px-[32px]">
 
                 <div className="mb-14 text-center">
                     <p className="mb-3 text-sm font-semibold text-[#0373BB]">
@@ -50,12 +50,12 @@ export default function BuiltAroundYou() {
                     </h2>
                 </div>
 
-                <div className="grid gap-5 md:grid-cols-2">
+                <div className="grid gap-4 md:gap-6 md:grid-cols-2">
                     {FEATURES.map((feature) => (
                         <a
                             key={feature.href}
                             href={feature.href}
-                            className="group flex justify-between rounded-[22px] bg-[#EDF5FD] px-8 py-8 transition-all duration-300"
+                            className="group flex justify-between rounded-[24px] bg-[#EEF8FF] px-6 py-6 transition-all duration-300"
                         >
                             <div className="flex gap-5">
                                 <feature.icon className="mt-1 h-7 w-7 shrink-0 text-[#1F3A6D]" />
@@ -71,7 +71,7 @@ export default function BuiltAroundYou() {
                                 </div>
                             </div>
 
-                            <ArrowUpRightIcon className="mt-1 h-4 w-4 shrink-0 text-[#1F3A6D] transition-transform duration-300" />
+                            <ArrowUpRightIcon className="mt-1 h-5 w-5 shrink-0 text-[#1F3A6D] transition-transform duration-300" />
                         </a>
                     ))}
                 </div>

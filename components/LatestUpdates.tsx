@@ -3,6 +3,7 @@ import Image from "next/image";
 import News1 from "@/public/assets/images/news-1.png";
 import News2 from "@/public/assets/images/news-2.png";
 import News3 from "@/public/assets/images/news-3.png";
+import ArrowUpRightIcon from "./icons/ArrowUpRightIcon";
 
 const news = [
   {
@@ -41,7 +42,7 @@ export default function LatestUpdates() {
           {news.map((item) => (
             <article
               key={item.title}
-              className="overflow-hidden rounded-[24px] bg-white shadow-sm"
+              className="overflow-hidden rounded-[24px] bg-white shadow-lg"
             >
               <Image
                 src={item.image}
@@ -54,13 +55,15 @@ export default function LatestUpdates() {
                   {item.date}
                 </p>
 
-                <h3 className="mt-4 text-[18px] font-semibold leading-7 text-[#163A70]">
+                <h3 className="mt-4 text-[18px] font-semibold leading-7 text-[#202945]">
                   {item.title}
                 </h3>
 
-                <button className="mt-8 rounded-full bg-[#F5F5F5] px-5 py-2 text-sm text-[#163A70]">
-                  Read More →
+                <button className="flex items-center gap-2 mt-8 w-fit rounded-full bg-[#F9F2DB] px-6 py-3 text-sm font-bold text-[#1F3A6D]">
+                  Read More <ArrowUpRightIcon className="w-2 h-2 font-bold" />
                 </button>
+
+
               </div>
             </article>
           ))}

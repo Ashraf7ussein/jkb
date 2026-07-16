@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import Image from "next/image";
-
 import CreditCard from "@/public/assets/images/credit-card.png";
+import ArrowUpRightIcon from "./icons/ArrowUpRightIcon";
 
 const tabs = [
   {
@@ -44,19 +44,18 @@ export default function CardsSection() {
   const card = tabs[active];
 
   return (
-    <section className="bg-[#F7F7F8] py-20">
-      <div className="mx-auto max-w-[1120px] px-5">
-        {/* Tabs */}
-        <div className="mb-10 flex justify-center">
-          <div className="inline-flex rounded-full bg-white p-1 shadow-sm">
+    <section className="bg-[#F7F7F8] py-6 md:py-20">
+      <div className="mx-auto max-w-[1120px] px-6">
+        <div className="mb-12 flex justify-center">
+          <div className="inline-flex rounded-full bg-white p-2">
             {tabs.map((tab, index) => (
               <button
                 key={tab.id}
                 onClick={() => setActive(index)}
-                className={`rounded-full px-6 py-2 text-sm font-medium transition-all duration-300 ${
+                className={`cursor-pointer rounded-full px-3.5 md:px-6 py-2 text-sm font-bold transition-all duration-300 ${
                   active === index
                     ? "bg-[#F6C33B] text-[#1F3A6D]"
-                    : "text-[#1F3A6D] hover:bg-gray-100"
+                    : "text-[#1F3A6D]"
                 }`}
               >
                 {tab.title}
@@ -65,27 +64,24 @@ export default function CardsSection() {
           </div>
         </div>
 
-        {/* Card */}
         <div className="overflow-hidden rounded-[28px] bg-white">
           <div className="grid lg:grid-cols-2">
-            {/* Content */}
-            <div className="flex flex-col justify-center p-8 lg:p-14">
-              <p className="mb-4 text-sm text-[#6B7A99]">{card.subtitle}</p>
+            <div className="flex flex-col justify-center p-12 lg:p-14">
+              <p className="mb-4 text-sm text-[#1F3A6D]">{card.subtitle}</p>
 
               <h2 className="text-[28px] font-semibold leading-tight text-[#143E73] lg:text-[36px]">
                 {card.heading}
               </h2>
 
-              <p className="mt-6 max-w-[470px] text-[15px] leading-7 text-[#768196]">
+              <p className="mt-6 max-w-[470px] text-[15px] leading-7 text-[#0373BB]">
                 {card.description}
               </p>
 
-              <button className="mt-8 w-fit rounded-full bg-[#F5F5F5] px-6 py-3 text-sm font-medium text-[#1F3A6D] transition hover:bg-[#ECECEC]">
-                Learn More →
+              <button className="flex items-center gap-2 mt-8 w-fit rounded-full bg-[#F9F2DB] px-6 py-3 text-sm font-bold text-[#1F3A6D]">
+                Learn More <ArrowUpRightIcon className="w-2 h-2 font-bold" />
               </button>
             </div>
 
-            {/* Image */}
             <div className="relative min-h-[260px] lg:min-h-[420px]">
               <Image
                 src={card.image}

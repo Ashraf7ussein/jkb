@@ -15,7 +15,8 @@ export default function MobileBankingSection() {
 
       <div className="absolute inset-0" />
 
-      <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-between px-6 py-20 lg:flex-row">
+      <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-between 
+      px-4 pt-20 pb-10 lg:flex-row">
 
         <div className="max-w-xl text-white">
 
@@ -29,26 +30,18 @@ export default function MobileBankingSection() {
             made thoughtful
           </h2>
 
-          <p className="mt-6 max-w-md text-white/80">
+          <p className="mt-6 max-w-md text-white">
             Manage your money on the go—check balances,
             pay bills and transfer funds, all from your phone.
           </p>
 
           <div className="mt-8 flex gap-4">
-
-      
-            <GooglePlay />
-            < AppStore/>
+            < AppStore className="w-[140px]"/>
+            <GooglePlay className="w-[140px]" />
 
           </div>
 
         </div>
-
-        <img
-          src="/images/mobile/mobile-phone.png"
-          className="mt-12 w-[320px] lg:mt-0"
-          alt=""
-        />
 
       </div>
     </section>
